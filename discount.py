@@ -15,9 +15,13 @@ def calculate_discount():
     discount_amount = amount * discount_rate
     final_amount = amount - discount_amount
 
+    gst = discount_amount * 0.05
+    final_amount = discount_amount + gst
+
     print("\n--- Bill Summary ---")
     print(f"Purchase Amount : Rs. {amount:.2f}")
     print(f"Discount ({percent_label})  : Rs. {discount_amount:.2f}")
+    print(f"GST (5%) : Rs. {gst:.2f}")
     print(f"Final Payable   : Rs. {final_amount:.2f}")
 
 if __name__ == "__main__":
